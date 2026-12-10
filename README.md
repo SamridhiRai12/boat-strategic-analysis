@@ -60,6 +60,29 @@ The uploaded Session 6 presentation records the problem definition, evidence bas
 
 Accordingly, this repository documents the **business problem, research process and proposed AI method**. It does not claim that the proposed intelligence workflows are a deployed production system or that automated counterfeit detection has been proven.
 
+## boAt Bot: AI-assisted research demonstrations
+
+The project was supported by a conversational AI research assistant, referred to as **boAt Bot**, to explore business questions and organise research outputs. These examples demonstrate analytical support; they are not presented as independently verified market intelligence.
+
+### 1. Competitor comparison
+A prompt comparing **boAt, Noise, Boult and JBL** across pricing, product features and competitive positioning. The response distinguishes boAt's value-oriented variety, Noise's wearable focus, Boult's specification-led positioning and JBL's audio heritage. The price bands are described as indicative, not verified live prices.
+
+### 2. Counterfeit-product awareness
+A research output explaining warning signs customers can look for in packaging and product details, alongside prevention approaches for boAt. This is awareness and research support—not an authentication tool or proof that a product is genuine or counterfeit.
+
+### 3. Competitive advantage summary
+A comparative table highlighting brand recognition, wearable ecosystem, features-per-rupee and sound engineering. The output cautions that these are strategic assessments, not universal product rankings.
+
+### 4. Financial trend review
+A chart-based review of Imagine Marketing's consolidated revenue trend across FY2022–FY2025. The bot output describes revenue as peaking around FY2023 and declining over the following two years. This observation is a starting point for analysis and should be checked against the underlying financial statements.
+
+### What these demonstrations show
+- Translating business questions into structured research prompts
+- Comparing competitors across relevant strategic dimensions
+- Organising counterfeit-awareness research into practical checks
+- Summarising financial trends for further investigation
+- Treating AI responses as drafts that require source verification and human judgement
+
 ## Skills demonstrated
 
 - Business problem framing and managerial diagnosis
