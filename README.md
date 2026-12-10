@@ -1,61 +1,85 @@
-# boAt – Strategic Analysis
+# Protecting boAt's Audio Market Share & Defending Profitability
 
-An academic business strategy project examining two challenges relevant to **boAt (Imagine Marketing Limited)**: counterfeit products and competitive pricing pressure.
+An academic capstone project by **Learning Team 6** at the Fortune Institute of International Business (FIIB), developed for *Foundations of AI in Business*.
 
-The project explores how brand protection and pricing strategy can support customer trust, competitive positioning and long-term brand strength.
+The project examines how boAt can protect its leadership in the audio segment against two connected pressures: **competitive price erosion** and **unauthorised grey-market counterfeits**. It develops an evidence-led, human-in-the-loop approach for AI-assisted decision support.
 
-## Project Snapshot
+## Project snapshot
 
 | Area | Details |
 |---|---|
 | Company | boAt (Imagine Marketing Limited) |
-| Project focus | Counterfeit products and competitive pricing |
-| Context | FIIB academic / consulting-style project |
-| Strategic lens | Brand protection, customer trust and market positioning |
+| Project type | Academic capstone / business problem-solving |
+| Team | Learning Team 6 |
+| Focus | Audio market share, pricing pressure and grey-market counterfeits |
+| Decision context | CMO and Head of Audio Category Strategy |
+| Status represented in the Session 6 submission | Problem definition and evidence base completed; proposed method defined; agent build/demo identified as the next stage |
 
-## Business Problem
+## Managerial problem
 
-Counterfeit products can confuse customers, weaken trust and affect the value of an established brand. At the same time, intense competition and price pressure can make it difficult to protect brand positioning while remaining attractive to price-conscious consumers.
+**How can boAt protect its market share in the audio segment against competitive price erosion and unauthorised grey-market counterfeits?**
 
-This project frames these issues as strategic problems and explores possible responses.
+The presentation frames two related pressures:
 
-## Project Objectives
+1. **Price erosion:** Low-cost, feature-packed alternatives and promotional discounting can put pressure on margins and brand equity.
+2. **Grey-market counterfeits:** Counterfeit products and gaps in manual enforcement can affect customer trust, reviews, revenue and market share.
 
-- Understand the counterfeit-product challenge and its implications for brand trust.
-- Examine competitive pricing pressure in the consumer electronics and audio-accessories market.
-- Explore an AI-supported concept for identifying or addressing counterfeit-related concerns.
-- Develop strategic recommendations that balance brand protection and competitive positioning.
+The project highlights the strategic importance of audio to the business. The Session 6 presentation reports that audio represented **84.23% of FY25 product-sales revenue** (₹2,586.04 crore out of ₹3,070.39 crore), based on the team's cited approved problem-definition note.
 
-## Approach
+## Evidence-led approach
 
-1. **Problem identification** – frame counterfeit products and price competition as business challenges.
-2. **Business and market research** – examine the company context, customer concerns and competitive environment.
-3. **Solution exploration** – consider an AI-enabled brand-protection concept, including the Boat Bot idea.
-4. **Strategic recommendations** – connect the proposed response to customer trust and brand positioning.
+The team organised its evidence requirements across four areas:
 
-## Key Project Themes
+- **Financial health:** margins, sales, inventory, cash and working capital.
+- **Competition:** market share, competitor pricing and product differentiation.
+- **Counterfeits and channels:** counterfeit complaints, supply chain, warranty and verification.
+- **Customer and strategy:** geography, repeat purchase, R&D, marketing and policy.
 
-- Brand authenticity and customer confidence
-- Counterfeit-product awareness and detection
-- Competitive pricing and differentiation
-- AI-enabled customer support and brand protection
+The evidence workflow was: **Think → Challenge → Decide → Find → Verify**. AI was used to challenge the initial evidence list and identify gaps or redundancy; the team retained responsibility for accepting, modifying or rejecting suggestions and verifying sources.
 
-## Skills Demonstrated
+The presentation's decision-critical findings include boAt's reported branded personal-audio market position, disclosed competitor pricing pressure, and a cited legal record relating to counterfeit products. These findings inform the questions to investigate; they are not presented as proof of causality.
 
-- Strategic and problem-solving thinking
-- Business and competitor research
-- Customer-centric analysis
-- AI solution conceptualisation
-- Recommendation development and presentation
+## Proposed AI-assisted method
 
-## Project Context & Disclaimer
+The Session 6 submission defines three bounded analytical workstreams:
 
-This is an academic project. The analysis and concepts are intended for learning and strategic discussion; they should not be interpreted as official recommendations from boAt or as a deployed counterfeit-detection system.
+### 1. Pricing intelligence
+Compare price, discount and feature signals to surface potential value-positioning patterns. Insights must be checked against cited evidence before use.
+
+### 2. Counterfeit intelligence
+Connect counterfeit/complaint, supply-chain and warranty/verification signals to flag potential seller or channel hotspots for investigation. Brand Protection must verify evidence before any action.
+
+### 3. Category performance
+Synthesise sales, geography, market-share, inventory and repeat-purchase information to surface performance patterns and competing explanations. Category Strategy validates the interpretation.
+
+**Human-in-the-loop principle:** AI-generated output is an analytical aid, not evidence by itself. Human teams validate the evidence and decide what action, if any, is appropriate.
+
+## Current scope and limitations
+
+The uploaded Session 6 presentation records the problem definition, evidence base and evidence register as completed, with the proposed method defined. It lists building/configuring the decision-support chatbot, testing evidence-grounded scenarios, verifying outputs against the evidence register and refining the workflow as the next capstone stage.
+
+Accordingly, this repository documents the **business problem, research process and proposed AI method**. It does not claim that the proposed intelligence workflows are a deployed production system or that automated counterfeit detection has been proven.
+
+## Skills demonstrated
+
+- Business problem framing and managerial diagnosis
+- Evidence planning, source evaluation and verification
+- Competitive and pricing analysis
+- Brand protection and channel-risk analysis
+- AI use-case design and human-in-the-loop thinking
+- Team collaboration and business presentation
+
+## Project links
+
+- [Boat Bot – ChatGPT project](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project)
+- [Samridhi Rai – GitHub profile](https://github.com/SamridhiRai12)
+- [Samridhi Rai – LinkedIn](https://www.linkedin.com/in/samridhirai)
+
+## Academic context
+
+This is a student capstone project prepared for FIIB's *Foundations of AI in Business*. The analysis is for academic learning and discussion and is not an official statement or recommendation from boAt / Imagine Marketing Limited.
 
 ## Author
 
 **Samridhi Rai**  
 PGDM – Financial Management | Fortune Institute of International Business (FIIB)
-
-- [GitHub Profile](https://github.com/SamridhiRai12)
-- [LinkedIn](https://www.linkedin.com/in/samridhirai)
