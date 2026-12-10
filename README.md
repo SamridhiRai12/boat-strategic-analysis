@@ -60,6 +60,19 @@ The uploaded Session 6 presentation records the problem definition, evidence bas
 
 Accordingly, this repository documents the **business problem, research process and proposed AI method**. It does not claim that the proposed intelligence workflows are a deployed production system or that automated counterfeit detection has been proven.
 
+## boAt Bot — proof of work
+
+The following screenshots show examples of the AI-assisted research outputs developed during the project.
+
+### Research demonstration 1
+![boAt Bot evidence screenshot 4](boat-evidence-4.png)
+
+### Research demonstration 2
+![boAt Bot evidence screenshot 5](boat-evidence-5.png)
+
+### Counterfeit-product awareness
+![boAt Bot counterfeit awareness research](boat-evidence-counterfeits.png)
+
 ## boAt Bot: AI-assisted research demonstrations
 
 The project was supported by a conversational AI research assistant, referred to as **boAt Bot**, to explore business questions and organise research outputs. These examples demonstrate analytical support; they are not presented as independently verified market intelligence.
