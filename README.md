@@ -1,6 +1,6 @@
 # Protecting boAt's Audio Market Share & Defending Profitability
 
-An academic capstone project by **Learning Team 6** at the Fortune Institute of International Business (FIIB), developed for *Foundations of AI in Business*.
+An academic capstone project , developed for *Foundations of AI in Business*.
 
 The project examines how boAt can protect its leadership in the audio segment against two connected pressures: **competitive price erosion** and **unauthorised grey-market counterfeits**. It develops an evidence-led, human-in-the-loop approach for AI-assisted decision support.
 
